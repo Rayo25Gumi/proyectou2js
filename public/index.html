@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Alertes Meteo</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Alertas Meteorologicas</h1>
+
+
+
+<form id="formCrear">
+
+    <h2>Crear alerta</h2>
+
+<input id="tipo" placeholder="Tipo" required>
+<input id="nivel" placeholder="Nivel" required>
+<input id="area" placeholder="Área" required>
+<input id="descripcion" placeholder="Descripción" required>
+
+<label>
+Activa
+<input type="checkbox" id="activa">
+</label>
+
+<button type="submit">Crear alerta</button>
+
+</form>
+
+<hr>
+
+<div id="alertas"></div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
